@@ -1,0 +1,44 @@
+ticker,name,asset_class,universe
+SPY,US Large Cap Equity,Equity,Multi-asset ETFs
+IWM,US Small Cap Equity,Equity,Multi-asset ETFs
+EFA,International Developed Equity,Equity,Multi-asset ETFs
+EEM,Emerging Markets Equity,Equity,Multi-asset ETFs
+AGG,US Aggregate Bonds,Fixed Income,Multi-asset ETFs
+TLT,Long-Term US Treasuries,Fixed Income,Multi-asset ETFs
+TIP,Inflation-Protected Treasuries,Fixed Income,Multi-asset ETFs
+LQD,Investment Grade Corporates,Fixed Income,Multi-asset ETFs
+HYG,High Yield Corporates,Fixed Income,Multi-asset ETFs
+VNQ,US Real Estate (REITs),Real Assets,Multi-asset ETFs
+GLD,Gold,Real Assets,Multi-asset ETFs
+DBC,Broad Commodities,Real Assets,Multi-asset ETFs
+XLK,Technology,Sector,US sector ETFs
+XLF,Financials,Sector,US sector ETFs
+XLV,Health Care,Sector,US sector ETFs
+XLE,Energy,Sector,US sector ETFs
+XLY,Consumer Discretionary,Sector,US sector ETFs
+XLP,Consumer Staples,Sector,US sector ETFs
+XLI,Industrials,Sector,US sector ETFs
+XLU,Utilities,Sector,US sector ETFs
+XLB,Materials,Sector,US sector ETFs
+XLRE,Real Estate,Sector,US sector ETFs
+XLC,Communication Services,Sector,US sector ETFs
+AAPL,Apple,Stock,Mega-cap stocks
+MSFT,Microsoft,Stock,Mega-cap stocks
+NVDA,NVIDIA,Stock,Mega-cap stocks
+AMZN,Amazon,Stock,Mega-cap stocks
+GOOGL,Alphabet,Stock,Mega-cap stocks
+META,Meta Platforms,Stock,Mega-cap stocks
+BRK-B,Berkshire Hathaway,Stock,Mega-cap stocks
+JPM,JPMorgan Chase,Stock,Mega-cap stocks
+V,Visa,Stock,Mega-cap stocks
+UNH,UnitedHealth,Stock,Mega-cap stocks
+JNJ,Johnson & Johnson,Stock,Mega-cap stocks
+XOM,Exxon Mobil,Stock,Mega-cap stocks
+PG,Procter & Gamble,Stock,Mega-cap stocks
+HD,Home Depot,Stock,Mega-cap stocks
+COST,Costco,Stock,Mega-cap stocks
+LLY,Eli Lilly,Stock,Mega-cap stocks
+WMT,Walmart,Stock,Mega-cap stocks
+KO,Coca-Cola,Stock,Mega-cap stocks
+CAT,Caterpillar,Stock,Mega-cap stocks
+NEE,NextEra Energy,Stock,Mega-cap stocks
