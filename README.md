@@ -2,7 +2,7 @@
 
 **An interactive tool that builds optimal portfolios with six institutional methods, then tests whether those methods actually work on data they have not seen.**
 
-**[▶ Open the live app](LIVE_URL)** · Built with Python, Streamlit, Plotly and [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
+**[▶ Open the live app](https://portfolio-optimizer-backtester.streamlit.app)** · Built with Python, Streamlit, Plotly and [PyPortfolioOpt](https://github.com/PyPortfolio/PyPortfolioOpt)
 
 ![Optimal portfolio](docs/optimal-portfolio.png)
 
